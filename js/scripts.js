@@ -17,6 +17,9 @@
     render();
     btn.addEventListener("click", function () {
       var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      // Transition douce entre les thèmes (classe retirée juste après).
+      root.classList.add("theme-anim");
+      window.setTimeout(function () { root.classList.remove("theme-anim"); }, 500);
       root.setAttribute("data-theme", next);
       try { localStorage.setItem("theme", next); } catch (e) {}
       render();
