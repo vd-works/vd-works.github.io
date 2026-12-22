@@ -47,3 +47,23 @@
     document.addEventListener("mouseleave", function () { halo.classList.remove("on"); });
   });
 })();
+
+/* Apparition progressive des sections au defilement. */
+(function () {
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduce || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("js");
+  document.addEventListener("DOMContentLoaded", function () {
+    var items = document.querySelectorAll(".hero, .section");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
+    items.forEach(function (el, i) {
+      el.classList.add("reveal");
+      if (el.classList.contains("hero")) el.style.setProperty("--d", ".05s");
+      io.observe(el);
+    });
+  });
+})();
