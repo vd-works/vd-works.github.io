@@ -5,278 +5,105 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Site personnel, CV et portfolio de compétences de Victorien Dupuis, étudiant en BUT 1 Réseaux et Télécommunications.">
   <meta name="author" content="Victorien Dupuis">
-  <title>Accueil — Victorien Dupuis | BUT 1 R&amp;T</title>
+  <title>Victorien Dupuis — BUT 1 R&amp;T</title>
   <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Nunito:wght@300;400;600;700&amp;family=Varela+Round&amp;display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
   <link href="css/styles.css" rel="stylesheet">
+  <script src="js/scripts.js"></script>
 </head>
-<body id="page-top">
+<body>
   <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
 
-  <!-- Navigation uniforme -->
-  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Navigation principale">
-    <div class="container px-4 px-lg-5">
-      <a class="navbar-brand" href="index.html">Victorien Dupuis</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu de navigation">
-        Menu <i class="bi bi-list ms-1" aria-hidden="true"></i>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="cv.html">CV</a>
-          </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="portfolio.html" id="navPortfolio" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              Portfolio
-            </a>
-            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navPortfolio">
-              <li><a class="dropdown-item" href="portfolio.html"><i class="bi bi-grid me-2 text-primary-gs" aria-hidden="true"></i>Vue d'ensemble</a></li>
-              <li><hr class="dropdown-divider"></li>
-              <li><a class="dropdown-item" href="competences/administrer.html"><i class="bi bi-router me-2 text-primary-gs" aria-hidden="true"></i>Administrer</a></li>
-              <li><a class="dropdown-item" href="competences/connecter.html"><i class="bi bi-broadcast me-2 text-primary-gs" aria-hidden="true"></i>Connecter</a></li>
-              <li><a class="dropdown-item" href="competences/programmer.html"><i class="bi bi-code-slash me-2 text-primary-gs" aria-hidden="true"></i>Programmer</a></li>
-            </ul>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="projets.html">Projets</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Masthead sobre (signature Grayscale) -->
-  <header class="masthead d-flex align-items-center">
-    <div class="container px-4 px-lg-5 text-center">
-      <p class="eyebrow mb-3">BUT 1 Réseaux &amp; Télécommunications</p>
-      <h1 class="mx-auto my-0 text-uppercase">Victorien Dupuis</h1>
-      <p class="masthead-subtitle mx-auto mt-3 mb-5">
-        Étudiant en première année de BUT Réseaux et Télécommunications. Bienvenue sur mon site personnel regroupant mon parcours, mon CV et mon portfolio de compétences.
-      </p>
-      <div class="d-flex flex-wrap justify-content-center gap-3">
-        <a class="btn btn-gs btn-gs-primary" href="#presentation">Me découvrir</a>
-        <a class="btn btn-gs btn-gs-outline-light" href="portfolio.html">Accéder au portfolio</a>
-      </div>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">Victorien Dupuis</a>
+      <nav class="nav" aria-label="Navigation principale">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="cv.html">CV</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="projets.html">Projets</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-label="Changer de thème">☾</button>
+      </nav>
     </div>
   </header>
 
   <main id="contenu-principal">
-    <!-- Présentation succincte -->
-    <section class="about-section text-center" id="presentation">
-      <div class="container px-4 px-lg-5">
-        <div class="row gx-4 gx-lg-5 justify-content-center">
-          <div class="col-lg-8">
-            <p class="eyebrow mb-2">Présentation personnelle</p>
-            <h2 class="text-white mb-4">Comprendre, bâtir et sécuriser les infrastructures numériques</h2>
-            <p class="text-white-50 mb-4">
-              Je m'appelle <strong class="text-white">Victorien Dupuis</strong> et je prépare actuellement un <strong class="text-white">BUT Réseaux et Télécommunications</strong>. Attiré par le fonctionnement concret des réseaux informatiques, l'administration des systèmes Linux et la programmation d'outils techniques, j'apprends à concevoir des solutions fiables au travers des Situations d'Apprentissage et d'Évaluation (SAÉ).
-            </p>
-            <p class="text-white-50 mb-5">
-              Ce site, réalisé dans le cadre de la SAÉ 1.04, a vocation à m'accompagner tout au long de mon cursus pour présenter mon CV, mes réalisations techniques et la progression de mes compétences.
-            </p>
-          </div>
+    <div class="wrap">
+      <section class="hero">
+        <p class="eyebrow">BUT 1 Réseaux &amp; Télécommunications</p>
+        <h1>Victorien Dupuis</h1>
+        <p class="lead">
+          Étudiant en première année de BUT R&amp;T. Je m'intéresse aux réseaux, à l'administration des systèmes Linux et à la programmation d'outils techniques.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="portfolio.html">Voir le portfolio</a>
+          <a class="btn" href="cv.html">Consulter le CV</a>
         </div>
+      </section>
 
-        <div class="row g-4 justify-content-center text-start">
-          <div class="col-12 col-md-4">
-            <div class="about-stat">
-              <div class="eyebrow mb-2">Formation</div>
-              <h3 class="h5 text-white mb-2">BUT 1 R&amp;T</h3>
-              <p class="small text-white-50 mb-0">
-                Réseaux locaux, systèmes d'exploitation, télécommunications, programmation Python et développement web.
-              </p>
-            </div>
-          </div>
-          <div class="col-12 col-md-4">
-            <div class="about-stat">
-              <div class="eyebrow mb-2">Approche pratique</div>
-              <h3 class="h5 text-white mb-2">3 compétences clés</h3>
-              <p class="small text-white-50 mb-0">
-                Administrer, Connecter et Programmer, illustrées par des traces concrètes issues uniquement de SAÉ.
-              </p>
-            </div>
-          </div>
-          <div class="col-12 col-md-4">
-            <div class="about-stat">
-              <div class="eyebrow mb-2">Objectif</div>
-              <h3 class="h5 text-white mb-2">Stage &amp; alternance</h3>
-              <p class="small text-white-50 mb-0">
-                Construire des bases solides en administration réseau et développement pour intégrer une équipe technique.
-              </p>
-            </div>
-          </div>
-        </div>
+      <section class="section" id="presentation">
+        <h2 class="section-title">À propos</h2>
+        <p>
+          Je prépare un <strong>BUT Réseaux et Télécommunications</strong> et j'apprends à concevoir des solutions fiables au travers des Situations d'Apprentissage et d'Évaluation (SAÉ) : réseaux locaux, systèmes d'exploitation, transmissions, programmation Python et développement web.
+        </p>
+        <p class="muted">
+          Ce site, réalisé dans le cadre de la SAÉ 1.04, m'accompagne tout au long du cursus pour présenter mon CV, mes réalisations et la progression de mes compétences. Objectif : stage puis alternance en administration systèmes, réseaux ou cybersécurité.
+        </p>
+      </section>
 
-        <div class="mt-5">
-          <a class="btn btn-gs btn-gs-outline-light" href="cv.html">Consulter mon CV complet</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Aperçu des 3 compétences (mise en page signature Grayscale) -->
-    <section class="projects-section" id="apercu-competences">
-      <div class="container px-4 px-lg-5">
-        <div class="text-center mb-5">
-          <p class="eyebrow mb-2">Programme National BUT 1 R&amp;T</p>
-          <h2 class="mb-3">Aperçu de mon portfolio</h2>
-          <hr class="divider-sage mx-auto">
-        </div>
-
-        <!-- Compétence mise en avant : Programmer (SAÉ 1.05 & 1.04) -->
-        <div class="row gx-0 mb-4 mb-lg-5 align-items-center bg-white shadow-sm rounded overflow-hidden border">
-          <div class="col-xl-7 col-lg-6">
-            <div class="project-visual">
-              <img src="assets/img/bg-masthead.jpg" alt="Paysage monochrome illustrant la compétence Programmer">
-              <span class="project-visual-badge">RT3 · AC13.01 à AC13.06</span>
+      <section class="section" id="apercu-competences">
+        <h2 class="section-title">Compétences</h2>
+        <div class="rows">
+          <a class="row" href="competences/administrer.html">
+            <span class="meta">RT1 · AC11</span>
+            <div>
+              <h3>Administrer</h3>
+              <p>Réseaux locaux, adressage IP, postes clients et hygiène informatique (SAÉ 1.01 &amp; 1.02).</p>
             </div>
-          </div>
-          <div class="col-xl-5 col-lg-6 p-4 p-lg-5">
-            <div class="featured-text text-center text-lg-start">
-              <p class="eyebrow mb-2">Compétence 3 — RT3</p>
-              <h3 class="h4 mb-3">Programmer</h3>
-              <p class="text-muted mb-4">
-                Création d'outils et d'applications informatiques pour les R&amp;T : collecte et traitement de données Open Data en Python (SAÉ 1.05 — Indice ATMO Hauts-de-France) et conception de ce site portfolio (SAÉ 1.04).
-              </p>
-              <a class="btn btn-gs btn-gs-primary btn-gs-sm" href="competences/programmer.html">
-                Voir les traces <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Compétence 1 : Administrer -->
-        <div class="row gx-0 mb-5 mb-lg-0 justify-content-center shadow-sm">
-          <div class="col-lg-6">
-            <div class="project-visual">
-              <img src="assets/img/demo-image-01.jpg" alt="Relief monochrome illustrant la compétence Administrer">
-              <span class="project-visual-badge">RT1 · AC11.01 à AC11.06</span>
-            </div>
-          </div>
-          <div class="col-lg-6">
-            <div class="project-tile text-center h-100 d-flex align-items-center">
-              <div class="project-text w-100 text-center text-lg-start">
-                <p class="eyebrow mb-2">Compétence 1 — RT1</p>
-                <h3 class="h4 text-white mb-3">Administrer</h3>
-                <p class="mb-4 text-white-50">
-                  Administrer les réseaux et l'Internet : configuration de réseaux locaux, adressage IP, administration de postes clients et bonnes pratiques d'hygiène informatique (SAÉ 1.01 &amp; SAÉ 1.02).
-                </p>
-                <a class="btn btn-gs btn-gs-outline-light btn-gs-sm" href="competences/administrer.html">
-                  Découvrir la page <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Compétence 2 : Connecter -->
-        <div class="row gx-0 justify-content-center shadow-sm">
-          <div class="col-lg-6">
-            <div class="project-visual">
-              <img src="assets/img/demo-image-02.jpg" alt="Montagnes brumeuses monochromes illustrant la compétence Connecter">
-              <span class="project-visual-badge">RT2 · AC12.01 à AC12.05</span>
-            </div>
-          </div>
-          <div class="col-lg-6 order-lg-first">
-            <div class="project-tile text-center h-100 d-flex align-items-center">
-              <div class="project-text w-100 text-center text-lg-end">
-                <p class="eyebrow mb-2">Compétence 2 — RT2</p>
-                <h3 class="h4 text-white mb-3">Connecter</h3>
-                <p class="mb-4 text-white-50">
-                  Connecter les entreprises et les usagers : mesure et analyse de signaux, caractérisation des supports de transmission et restitution technique (SAÉ 1.03).
-                </p>
-                <a class="btn btn-gs btn-gs-outline-light btn-gs-sm" href="competences/connecter.html">
-                  Découvrir la page <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact sobre (cartes Grayscale avec liens réels fonctionnels) -->
-    <section class="contact-section">
-      <div class="container px-4 px-lg-5">
-        <div class="row gx-4 gx-lg-5">
-          <div class="col-md-4 mb-3 mb-md-0">
-            <div class="card py-4 h-100">
-              <div class="card-body text-center">
-                <i class="bi bi-geo-alt-fill text-primary-gs fs-4 mb-2 d-inline-block" aria-hidden="true"></i>
-                <h3 class="m-0">Localisation</h3>
-                <hr class="my-4 mx-auto">
-                <div class="small text-muted">Hauts-de-France, France</div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3 mb-md-0">
-            <div class="card py-4 h-100">
-              <div class="card-body text-center">
-                <i class="bi bi-envelope-fill text-primary-gs fs-4 mb-2 d-inline-block" aria-hidden="true"></i>
-                <h3 class="m-0">Contact</h3>
-                <hr class="my-4 mx-auto">
-                <div class="small">
-                  <a href="mailto:contact@victoriendupuis.fr">contact@victoriendupuis.fr</a>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3 mb-md-0">
-            <div class="card py-4 h-100">
-              <div class="card-body text-center">
-                <i class="bi bi-github text-primary-gs fs-4 mb-2 d-inline-block" aria-hidden="true"></i>
-                <h3 class="m-0">GitHub</h3>
-                <hr class="my-4 mx-auto">
-                <div class="small">
-                  <a href="https://github.com/vd-works" target="_blank" rel="noopener noreferrer">github.com/vd-works</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="social d-flex justify-content-center gap-3">
-          <a href="https://github.com/vd-works" target="_blank" rel="noopener noreferrer" aria-label="Profil GitHub de Victorien Dupuis">
-            <i class="bi bi-github fs-5" aria-hidden="true"></i>
+            <span class="arrow" aria-hidden="true">→</span>
           </a>
-          <a href="mailto:contact@victoriendupuis.fr" aria-label="Envoyer un e-mail à Victorien Dupuis">
-            <i class="bi bi-envelope fs-5" aria-hidden="true"></i>
+          <a class="row" href="competences/connecter.html">
+            <span class="meta">RT2 · AC12</span>
+            <div>
+              <h3>Connecter</h3>
+              <p>Mesure de signaux, supports de transmission et restitution technique (SAÉ 1.03).</p>
+            </div>
+            <span class="arrow" aria-hidden="true">→</span>
           </a>
-          <a href="cv.html" aria-label="Consulter le CV de Victorien Dupuis">
-            <i class="bi bi-file-earmark-person fs-5" aria-hidden="true"></i>
+          <a class="row" href="competences/programmer.html">
+            <span class="meta">RT3 · AC13</span>
+            <div>
+              <h3>Programmer</h3>
+              <p>Traitement de données Open Data en Python et conception de ce site (SAÉ 1.05 &amp; 1.04).</p>
+            </div>
+            <span class="arrow" aria-hidden="true">→</span>
           </a>
         </div>
-      </div>
-    </section>
+      </section>
+
+      <section class="section" id="contact">
+        <h2 class="section-title">Contact</h2>
+        <dl class="skills">
+          <dt>E-mail</dt>
+          <dd><a href="mailto:contact@victoriendupuis.fr">contact@victoriendupuis.fr</a></dd>
+          <dt>GitHub</dt>
+          <dd><a href="https://github.com/vd-works" target="_blank" rel="noopener noreferrer">github.com/vd-works</a></dd>
+          <dt>Localisation</dt>
+          <dd>Hauts-de-France, France</dd>
+        </dl>
+      </section>
+    </div>
   </main>
 
-  <!-- Pied de page uniforme -->
-  <footer class="footer small">
-    <div class="container px-4 px-lg-5">
-      <div class="row gy-3 align-items-center">
-        <div class="col-12 col-md-5 text-center text-md-start">
-          &copy; 2026–2027 Victorien Dupuis — BUT 1 Réseaux &amp; Télécommunications
-        </div>
-        <div class="col-12 col-md-4 text-center">
-          <a href="index.html" class="me-3">Accueil</a>
-          <a href="cv.html" class="me-3">CV</a>
-          <a href="portfolio.html" class="me-3">Portfolio</a>
-          <a href="projets.html">Projets</a>
-        </div>
-        <div class="col-12 col-md-3 text-center text-md-end">
-          <a href="mentions-legales.html">Mentions légales et crédits</a>
-        </div>
-      </div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026–2027 Victorien Dupuis</span>
+      <span>
+        <a href="index.html">Accueil</a><a href="cv.html">CV</a><a href="portfolio.html">Portfolio</a><a href="projets.html">Projets</a><a href="mentions-legales.html" style="margin-right:0">Mentions légales</a>
+      </span>
     </div>
   </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-  <script src="js/scripts.js"></script>
 </body>
 </html>
