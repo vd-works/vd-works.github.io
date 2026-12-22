@@ -184,10 +184,8 @@ figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; }
 }
 
 @media print {
-  .site-header, .site-footer, .no-print { display: none !important; }
-  body { font-size: 11pt; }
-  main { padding: 0; }
-  a { text-decoration: none; }
+  body > * { display: none !important; }
+  body::before { content: "Impression non disponible. Ce site complète mon CV et ma lettre de motivation."; display: block; padding: 40px; font-family: sans-serif; color: #000; }
 }
 
 @media (prefers-reduced-motion: reduce) {
