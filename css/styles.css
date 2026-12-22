@@ -193,3 +193,10 @@ figcaption { font-size: .85rem; color: var(--muted); margin-top: 8px; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Halo qui suit le curseur ---------- */
+:root { --halo: rgba(36, 85, 230, 0.08); }
+:root[data-theme="dark"] { --halo: rgba(255, 255, 255, 0.075); }
+.halo { position: fixed; inset: 0; z-index: 1; pointer-events: none; opacity: 0; transition: opacity .3s; background: radial-gradient(520px circle at var(--hx, 50%) var(--hy, 50%), var(--halo), transparent 70%); }
+.halo.on { opacity: 1; }
+@media (hover: none), (prefers-reduced-motion: reduce) { .halo { display: none; } }

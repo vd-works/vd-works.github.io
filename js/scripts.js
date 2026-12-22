@@ -23,3 +23,27 @@
     });
   });
 })();
+
+/* Halo lumineux qui suit le curseur (desktop uniquement). */
+(function () {
+  if (!window.matchMedia("(hover: hover)").matches) return;
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  document.addEventListener("DOMContentLoaded", function () {
+    var halo = document.createElement("div");
+    halo.className = "halo";
+    halo.setAttribute("aria-hidden", "true");
+    document.body.appendChild(halo);
+    var x = 0, y = 0, queued = false;
+    function paint() {
+      halo.style.setProperty("--hx", x + "px");
+      halo.style.setProperty("--hy", y + "px");
+      queued = false;
+    }
+    document.addEventListener("mousemove", function (e) {
+      x = e.clientX; y = e.clientY;
+      halo.classList.add("on");
+      if (!queued) { queued = true; requestAnimationFrame(paint); }
+    });
+    document.addEventListener("mouseleave", function () { halo.classList.remove("on"); });
+  });
+})();
