@@ -4,7 +4,9 @@
   var saved = null;
   try { saved = localStorage.getItem("theme"); } catch (e) {}
   var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  root.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+  var initial = saved || (prefersDark ? "dark" : "light");
+  root.setAttribute("data-theme", initial);
+  root.setAttribute("data-bs-theme", initial);
 
   document.addEventListener("DOMContentLoaded", function () {
     var btn = document.getElementById("theme-toggle");
@@ -21,6 +23,7 @@
       root.classList.add("theme-anim");
       window.setTimeout(function () { root.classList.remove("theme-anim"); }, 500);
       root.setAttribute("data-theme", next);
+      root.setAttribute("data-bs-theme", next);
       try { localStorage.setItem("theme", next); } catch (e) {}
       render();
     });
