@@ -21,7 +21,7 @@
   <text x="498" y="153" text-anchor="middle" fill="#64a19d" font-family="Consolas, monospace" font-size="11">Trunk 802.1Q</text>
 
   <!-- Switch -->
-  <rect x="330" y="178" width="200" height="48" rx="6" fill="#1e2226" stroke="#adb5bd" stroke-width="1.8"/>
+  <rect x="300" y="178" width="260" height="48" rx="6" fill="#1e2226" stroke="#adb5bd" stroke-width="1.8"/>
   <text x="430" y="199" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Commutateur SW1</text>
   <text x="430" y="216" text-anchor="middle" fill="#ced4da" font-family="Consolas, monospace" font-size="11">VLAN 10 (Admin) · VLAN 20 (Postes)</text>
 
