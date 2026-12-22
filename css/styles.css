@@ -218,3 +218,5 @@ code { color: var(--text); }
 @media (max-width: 767.98px) { .navbar-collapse { padding: 8px 0 12px; } .theme-btn { margin: 6px 0 0 10px; } }
 .cta:hover { color: var(--text); }
 .cta-primary:hover { color: var(--bg); }
+/* Evite le decalage du contenu entre pages courtes et longues (barre de defilement) */
+html { scrollbar-gutter: stable; overflow-y: scroll; }
