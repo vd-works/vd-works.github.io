@@ -4,7 +4,7 @@ Site web personnel de **Victorien Dupuis** (BUT 1 Réseaux & Télécommunication
 
 Adresse en ligne : <https://victoriendupuis.fr>
 
-Design sobre et minimaliste, en HTML5 / CSS3 / JavaScript natif : **aucun framework**, aucune image de fond.
+Design sobre et minimaliste, sans image de fond, adapté du template **Start Bootstrap Grayscale** : HTML5, **Bootstrap 5.3.3 via CDN** (grille et barre de navigation), CSS personnalisé et JavaScript natif.
 
 ## Fonctionnalités
 
@@ -65,4 +65,4 @@ GitHub Pages republie automatiquement le site après chaque push sur `main`.
 
 ## Crédits
 
-Polices [Inter](https://rsms.me/inter/) et [JetBrains Mono](https://www.jetbrains.com/lp/mono/) (Open Font License) via Google Fonts.
+Template [Start Bootstrap Grayscale](https://startbootstrap.com/theme/grayscale) et [Bootstrap](https://getbootstrap.com/) (licence MIT). Polices [Inter](https://rsms.me/inter/) et [JetBrains Mono](https://www.jetbrains.com/lp/mono/) (Open Font License) via Google Fonts.
