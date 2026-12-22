@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Curriculum Vitae HTML/CSS de Victorien Dupuis, étudiant en BUT 1 Réseaux et Télécommunications.">
+  <meta name="author" content="Victorien Dupuis">
+  <title>CV — Victorien Dupuis | BUT 1 R&amp;T</title>
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;family=Nunito:wght@300;400;600;700&amp;family=Varela+Round&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#contenu-principal">Aller au contenu principal</a>
+
+  <!-- Navigation uniforme -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Navigation principale">
+    <div class="container px-4 px-lg-5">
+      <a class="navbar-brand" href="index.html">Victorien Dupuis</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Ouvrir le menu de navigation">
+        Menu <i class="bi bi-list ms-1" aria-hidden="true"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarResponsive">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Accueil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="cv.html">CV</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="portfolio.html" id="navPortfolio" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Portfolio
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navPortfolio">
+              <li><a class="dropdown-item" href="portfolio.html"><i class="bi bi-grid me-2 text-primary-gs" aria-hidden="true"></i>Vue d'ensemble</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="competences/administrer.html"><i class="bi bi-router me-2 text-primary-gs" aria-hidden="true"></i>Administrer</a></li>
+              <li><a class="dropdown-item" href="competences/connecter.html"><i class="bi bi-broadcast me-2 text-primary-gs" aria-hidden="true"></i>Connecter</a></li>
+              <li><a class="dropdown-item" href="competences/programmer.html"><i class="bi bi-code-slash me-2 text-primary-gs" aria-hidden="true"></i>Programmer</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="projets.html">Projets</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- En-tête de page sobre -->
+  <header class="page-hero">
+    <div class="container px-4 px-lg-5">
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3">
+        <div>
+          <p class="eyebrow mb-2">Curriculum Vitae</p>
+          <h1 class="mb-2">Victorien Dupuis</h1>
+          <p class="lead mb-0">
+            Étudiant en BUT 1 Réseaux &amp; Télécommunications
+          </p>
+        </div>
+        <div class="no-print">
+          <button type="button" class="btn btn-gs btn-gs-outline-light btn-gs-sm" onclick="window.print()">
+            <i class="bi bi-printer me-2" aria-hidden="true"></i>Imprimer / PDF
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenu-principal">
+    <section class="section-light">
+      <div class="container px-4 px-lg-5">
+        <div class="row g-4">
+          <!-- Colonne latérale -->
+          <div class="col-12 col-lg-4">
+            <div class="card-gs p-4 mb-4">
+              <h2 class="h5 mb-3"><i class="bi bi-person-vcard text-primary-gs me-2" aria-hidden="true"></i>Coordonnées</h2>
+              <ul class="list-unstyled small text-muted mb-0 d-grid gap-2">
+                <li><i class="bi bi-geo-alt text-primary-gs me-2" aria-hidden="true"></i>Hauts-de-France, France</li>
+                <li>
+                  <i class="bi bi-envelope text-primary-gs me-2" aria-hidden="true"></i>
+                  <a href="mailto:contact@victoriendupuis.fr">contact@victoriendupuis.fr</a>
+                </li>
+                <li>
+                  <i class="bi bi-github text-primary-gs me-2" aria-hidden="true"></i>
+                  <a href="https://github.com/vd-works" target="_blank" rel="noopener noreferrer">github.com/vd-works</a>
+                </li>
+                <li><i class="bi bi-mortarboard text-primary-gs me-2" aria-hidden="true"></i>BUT 1 R&amp;T</li>
+              </ul>
+            </div>
+
+            <div class="card-gs p-4 mb-4">
+              <h2 class="h5 mb-3"><i class="bi bi-sliders text-primary-gs me-2" aria-hidden="true"></i>Compétences techniques</h2>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="fw-semibold">Réseaux (TCP/IP, VLAN, Routage)</span>
+                  <span class="text-muted font-mono">70 %</span>
+                </div>
+                <div class="progress progress-gs" role="progressbar" aria-label="Compétences réseaux" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 70%;"></div>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="fw-semibold">Python &amp; Traitement de données</span>
+                  <span class="text-muted font-mono">75 %</span>
+                </div>
+                <div class="progress progress-gs" role="progressbar" aria-label="Compétences Python" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="fw-semibold">Web (HTML5, CSS3, Bootstrap)</span>
+                  <span class="text-muted font-mono">75 %</span>
+                </div>
+                <div class="progress progress-gs" role="progressbar" aria-label="Compétences Web" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 75%;"></div>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="fw-semibold">Systèmes Linux, Bash &amp; Git</span>
+                  <span class="text-muted font-mono">65 %</span>
+                </div>
+                <div class="progress progress-gs" role="progressbar" aria-label="Compétences Linux et Git" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 65%;"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="d-flex justify-content-between small mb-1">
+                  <span class="fw-semibold">Télécommunications &amp; Mesures</span>
+                  <span class="text-muted font-mono">60 %</span>
+                </div>
+                <div class="progress progress-gs" role="progressbar" aria-label="Compétences télécommunications" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                  <div class="progress-bar" style="width: 60%;"></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-gs p-4 mb-4">
+              <h2 class="h5 mb-3"><i class="bi bi-translate text-primary-gs me-2" aria-hidden="true"></i>Langues</h2>
+              <ul class="list-unstyled small mb-0 d-grid gap-2">
+                <li class="d-flex justify-content-between align-items-center">
+                  <span>Français</span>
+                  <span class="badge badge-gs">Langue maternelle</span>
+                </li>
+                <li class="d-flex justify-content-between align-items-center">
+                  <span>Anglais</span>
+                  <span class="badge badge-gs">Technique / Courant (B1–B2)</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="card-gs p-4">
+              <h2 class="h5 mb-3"><i class="bi bi-compass text-primary-gs me-2" aria-hidden="true"></i>Qualités &amp; Intérêts</h2>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <span class="badge badge-dark-gs">Rigueur</span>
+                <span class="badge badge-dark-gs">Travail en binôme</span>
+                <span class="badge badge-dark-gs">Autonomie</span>
+                <span class="badge badge-dark-gs">Curiosité technique</span>
+              </div>
+              <p class="small text-muted mb-0">
+                <strong>Centres d'intérêt :</strong> informatique, infrastructures réseaux, cybersécurité, veille technologique.
+              </p>
+            </div>
+          </div>
+
+          <!-- Colonne principale -->
+          <div class="col-12 col-lg-8">
+            <div class="card-gs-flat p-4 p-lg-5 mb-4">
+              <p class="eyebrow mb-1">Profil</p>
+              <h2 class="h4 mb-3">Objectif professionnel</h2>
+              <p class="text-muted mb-0">
+                Étudiant sérieux et motivé en première année de <strong>BUT Réseaux et Télécommunications</strong>, je consolide des compétences techniques polyvalentes en administration de réseaux locaux, scripting Python, systèmes Linux et développement web. À terme, je souhaite mettre ce savoir-faire au service d'une entreprise lors d'un stage ou d'une alternance en administration systèmes, réseaux ou cybersécurité.
+              </p>
+            </div>
+
+            <div class="card-gs-flat p-4 p-lg-5 mb-4">
+              <p class="eyebrow mb-1">Parcours scolaire</p>
+              <h2 class="h4 mb-4">Formation</h2>
+              <div class="timeline-gs">
+                <div class="timeline-gs-item">
+                  <span class="timeline-gs-dot" aria-hidden="true"></span>
+                  <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                    <h3 class="h5 mb-0">BUT Réseaux &amp; Télécommunications (1re année)</h3>
+                    <span class="badge badge-gs font-mono">2026 – En cours</span>
+                  </div>
+                  <p class="small text-primary-gs fw-semibold mb-2">IUT — Hauts-de-France</p>
+                  <ul class="small text-muted mb-0">
+                    <li>Initiation aux réseaux locaux, adressage IPv4, commutation et simulation sous Cisco Packet Tracer (R1.01).</li>
+                    <li>Fondements des transmissions, étude de signaux et supports physiques (R1.05, SAÉ 1.03).</li>
+                    <li>Algorithmique et programmation Python, gestion de version Git/GitLab et développement Web (R1.07, R1.09, SAÉ 1.04 &amp; SAÉ 1.05).</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-gs-flat p-4 p-lg-5 mb-4">
+              <p class="eyebrow mb-1">Mises en situation professionnelle</p>
+              <h2 class="h4 mb-4">Projets académiques (SAÉ) &amp; Expériences</h2>
+              <div class="timeline-gs">
+                <div class="timeline-gs-item">
+                  <span class="timeline-gs-dot" aria-hidden="true"></span>
+                  <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                    <h3 class="h5 mb-0">SAÉ 1.05 — Traitement de données (Indice ATMO Hauts-de-France)</h3>
+                    <span class="badge badge-gs font-mono">Déc. 2026 – Janv. 2027</span>
+                  </div>
+                  <p class="small text-primary-gs fw-semibold mb-2">Projet en binôme — BUT 1 R&amp;T</p>
+                  <ul class="small text-muted mb-0">
+                    <li>Collecte automatisée en Python (<code>urllib</code>, API Open Data Atmo Hauts-de-France) couvrant 3 789 communes sur 5 départements.</li>
+                    <li>Nettoyage CSV, export JSON pour graphique CanvasJS, planification Gantt / XMind et gestion collaborative sur GitLab.</li>
+                  </ul>
+                </div>
+
+                <div class="timeline-gs-item">
+                  <span class="timeline-gs-dot" aria-hidden="true"></span>
+                  <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                    <h3 class="h5 mb-0">SAÉ 1.04 — Conception et déploiement d'un site personnel</h3>
+                    <span class="badge badge-gs font-mono">Déc. 2026 – Janv. 2027</span>
+                  </div>
+                  <p class="small text-primary-gs fw-semibold mb-2">Projet individuel — GitHub Pages</p>
+                  <p class="small text-muted mb-0">
+                    Adaptation du template Bootstrap Grayscale en site multi-pages responsive, conforme aux standards W3C et hébergé via Git sur GitHub Pages.
+                  </p>
+                </div>
+
+                <div class="timeline-gs-item">
+                  <span class="timeline-gs-dot" aria-hidden="true"></span>
+                  <div class="d-flex flex-wrap justify-content-between align-items-baseline gap-2 mb-1">
+                    <h3 class="h5 mb-0">SAÉ 1.01, 1.02 &amp; 1.03 — Réseaux, hygiène et transmissions</h3>
+                    <span class="badge badge-dark-gs font-mono">Semestre 1</span>
+                  </div>
+                  <p class="small text-primary-gs fw-semibold mb-2">BUT 1 R&amp;T</p>
+                  <p class="small text-muted mb-0">
+                    Sensibilisation à la cybersécurité, configuration d'un réseau local segmenté et caractérisation d'un dispositif de transmission physique.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="card-gs-flat p-4 p-lg-5">
+              <p class="eyebrow mb-1">Environnement technique</p>
+              <h2 class="h4 mb-4">Outils &amp; Logiciels</h2>
+              <div class="row g-3 small">
+                <div class="col-12 col-sm-6">
+                  <div class="ac-card">
+                    <div class="fw-bold mb-1">Réseaux</div>
+                    <div class="text-muted">Cisco Packet Tracer, Wireshark, CLI Cisco IOS, diagnostic TCP/IP</div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6">
+                  <div class="ac-card">
+                    <div class="fw-bold mb-1">Systèmes &amp; Serveurs</div>
+                    <div class="text-muted">Linux (Debian / Ubuntu), Windows, Bash, serveur web Apache</div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6">
+                  <div class="ac-card">
+                    <div class="fw-bold mb-1">Développement</div>
+                    <div class="text-muted">Python 3, HTML5, CSS3, Bootstrap 5, JSON / CSV, Git, GitHub, GitLab</div>
+                  </div>
+                </div>
+                <div class="col-12 col-sm-6">
+                  <div class="ac-card">
+                    <div class="fw-bold mb-1">Gestion de projet</div>
+                    <div class="text-muted">XMind, Online Gantt, Markdown, LibreOffice, Visual Studio Code</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page uniforme -->
+  <footer class="footer small">
+    <div class="container px-4 px-lg-5">
+      <div class="row gy-3 align-items-center">
+        <div class="col-12 col-md-5 text-center text-md-start">
+          &copy; 2026–2027 Victorien Dupuis — BUT 1 Réseaux &amp; Télécommunications
+        </div>
+        <div class="col-12 col-md-4 text-center">
+          <a href="index.html" class="me-3">Accueil</a>
+          <a href="cv.html" class="me-3">CV</a>
+          <a href="portfolio.html" class="me-3">Portfolio</a>
+          <a href="projets.html">Projets</a>
+        </div>
+        <div class="col-12 col-md-3 text-center text-md-end">
+          <a href="mentions-legales.html">Mentions légales et crédits</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/scripts.js"></script>
+</body>
+</html>
