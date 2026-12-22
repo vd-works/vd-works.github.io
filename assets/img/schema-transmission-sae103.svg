@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" width="860" height="330" role="img" aria-label="Schéma d'une chaîne de transmission et mesure d'atténuation pour la SAÉ 1.03">
+  <rect width="860" height="330" rx="8" fill="#141619"/>
+  <rect x="14" y="14" width="832" height="302" rx="6" fill="none" stroke="#2c3138" stroke-width="1.5"/>
+  <text x="34" y="44" fill="#64a19d" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1">SAÉ 1.03 — CHAÎNE DE TRANSMISSION &amp; MESURE D'ATTÉNUATION</text>
+
+  <!-- Blocs -->
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <rect x="44" y="84" width="160" height="66" rx="6" fill="#1e2226" stroke="#64a19d" stroke-width="2"/>
+    <text x="124" y="112" fill="#ffffff" font-size="13.5" font-weight="700">Générateur (GBF)</text>
+    <text x="124" y="132" fill="#adb5bd" font-size="11.5">Signal sinusoïdal Ve</text>
+
+    <rect x="254" y="84" width="170" height="66" rx="6" fill="#1e2226" stroke="#adb5bd" stroke-width="1.8"/>
+    <text x="339" y="112" fill="#ffffff" font-size="13.5" font-weight="700">Support physique</text>
+    <text x="339" y="132" fill="#ced4da" font-size="11.5">Coaxial / Paire / Fibre</text>
+
+    <rect x="474" y="84" width="150" height="66" rx="6" fill="#1e2226" stroke="#adb5bd" stroke-width="1.8"/>
+    <text x="549" y="112" fill="#ffffff" font-size="13.5" font-weight="700">Charge adaptée</text>
+    <text x="549" y="132" fill="#adb5bd" font-size="11.5">Signal reçu Vs</text>
+
+    <rect x="674" y="84" width="142" height="66" rx="6" fill="#1e2226" stroke="#64a19d" stroke-width="2"/>
+    <text x="745" y="112" fill="#ffffff" font-size="13.5" font-weight="700">Oscilloscope</text>
+    <text x="745" y="132" fill="#64a19d" font-size="11.5">Mesure Vpp / f / dB</text>
+  </g>
+
+  <!-- Connexions -->
+  <g stroke="#64a19d" stroke-width="2">
+    <line x1="204" y1="117" x2="254" y2="117"/>
+    <line x1="424" y1="117" x2="474" y2="117"/>
+    <line x1="624" y1="117" x2="674" y2="117"/>
+  </g>
+
+  <!-- Zone oscilloscope -->
+  <rect x="44" y="182" width="772" height="106" rx="6" fill="#0d0f12" stroke="#2c3138"/>
+  <line x1="60" y1="238" x2="800" y2="238" stroke="#343a40" stroke-dasharray="4 4"/>
+  <path d="M64 238 Q104 190 144 238 T224 238 T304 238 T384 238 T464 238 T544 238 T624 238 T704 238 T784 238" fill="none" stroke="#64a19d" stroke-width="2.5"/>
+  <path d="M64 238 Q104 214 144 238 T224 238 T304 238 T384 238 T464 238 T544 238 T624 238 T704 238 T784 238" fill="none" stroke="#ced4da" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="64" y="204" fill="#64a19d" font-family="Consolas, monospace" font-size="11.5">— Signal émis (Ve)</text>
+  <text x="230" y="204" fill="#ced4da" font-family="Consolas, monospace" font-size="11.5">- - Signal atténué en sortie (Vs)</text>
+</svg>

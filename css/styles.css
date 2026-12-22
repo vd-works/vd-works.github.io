@@ -1,0 +1,764 @@
+@charset "UTF-8";
+/*!
+ * Adaptation du thème Start Bootstrap - Grayscale v7.0.6 (licence MIT)
+ * Portfolio & CV — Victorien Dupuis (BUT 1 Réseaux & Télécommunications, SAÉ 1.04)
+ * Bootstrap 5.3.3 est chargé via CDN afin de conserver un dépôt léger.
+ */
+
+:root {
+  --gs-primary: #64a19d;
+  --gs-primary-dark: #4f837f;
+  --gs-primary-soft: rgba(100, 161, 157, 0.12);
+  --gs-black: #000000;
+  --gs-charcoal: #141619;
+  --gs-charcoal-light: #1e2226;
+  --gs-light: #f8f9fa;
+  --gs-surface: #ffffff;
+  --gs-border: #e5e7eb;
+  --gs-text: #212529;
+  --gs-muted: #5c646d;
+  --bs-primary: #64a19d;
+  --bs-primary-rgb: 100, 161, 157;
+  --bs-link-color: #4f837f;
+  --bs-link-hover-color: #3a6360;
+  --bs-body-font-family: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+}
+
+body {
+  font-family: var(--bs-body-font-family);
+  color: var(--gs-text);
+  background-color: var(--gs-light);
+  letter-spacing: 0.02em;
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1 0 auto;
+  min-width: 0;
+  width: 100%;
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, h5, h6,
+.font-display {
+  font-family: "Varela Round", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* Lien d'évitement (accessibilité clavier) */
+.skip-link {
+  position: absolute;
+  top: -120px;
+  left: 1rem;
+  z-index: 2000;
+  background-color: var(--gs-primary);
+  color: #ffffff;
+  padding: 0.55rem 1.1rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 1rem;
+  color: #ffffff;
+}
+
+/* Couleurs utilitaires alignées sur Grayscale */
+.text-primary-gs {
+  color: var(--gs-primary) !important;
+}
+
+.bg-charcoal {
+  background-color: var(--gs-charcoal) !important;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-family: "Varela Round", sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.18rem;
+  color: var(--gs-primary);
+}
+
+/* Boutons signature Grayscale */
+.btn-gs {
+  font-family: "Varela Round", sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+  padding: 1rem 1.85rem;
+  border-radius: 0.25rem;
+  transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.btn-gs-primary {
+  background-color: var(--gs-primary);
+  border: 1px solid var(--gs-primary);
+  color: #ffffff;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.16);
+}
+
+.btn-gs-primary:hover,
+.btn-gs-primary:focus {
+  background-color: var(--gs-primary-dark);
+  border-color: var(--gs-primary-dark);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-gs-outline-light {
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.btn-gs-outline-light:hover,
+.btn-gs-outline-light:focus {
+  background-color: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-gs-outline-dark {
+  background-color: transparent;
+  border: 1px solid var(--gs-primary);
+  color: var(--gs-primary-dark);
+}
+
+.btn-gs-outline-dark:hover,
+.btn-gs-outline-dark:focus {
+  background-color: var(--gs-primary);
+  border-color: var(--gs-primary);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.btn-gs-sm {
+  padding: 0.65rem 1.25rem;
+  font-size: 0.74rem;
+}
+
+/* ==========================================================================
+   Navigation (#mainNav — fidèle à Grayscale + menu déroulant sobre)
+   ========================================================================== */
+#mainNav {
+  min-height: 4rem;
+  background-color: #ffffff;
+  box-shadow: 0 1px 12px rgba(0, 0, 0, 0.06);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#mainNav .navbar-brand {
+  font-family: "Varela Round", sans-serif;
+  color: #141619;
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+  padding: 0.75rem 0;
+}
+
+#mainNav .navbar-toggler {
+  font-family: "Varela Round", sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  padding: 0.55rem 0.9rem;
+  color: var(--gs-primary-dark);
+  border: 1px solid var(--gs-primary);
+}
+
+#mainNav .navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(100, 161, 157, 0.25);
+}
+
+#mainNav .nav-link {
+  font-family: "Varela Round", sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+  color: #212529;
+  padding: 0.75rem 0.9rem;
+}
+
+#mainNav .nav-link:hover,
+#mainNav .nav-link:focus,
+#mainNav .nav-link.active {
+  color: var(--gs-primary-dark);
+}
+
+#mainNav .dropdown-menu {
+  border: 1px solid var(--gs-border);
+  border-radius: 0.35rem;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+  padding: 0.5rem 0;
+}
+
+#mainNav .dropdown-item {
+  font-size: 0.9rem;
+  padding: 0.55rem 1.25rem;
+  color: var(--gs-text);
+}
+
+#mainNav .dropdown-item:hover,
+#mainNav .dropdown-item:focus,
+#mainNav .dropdown-item.active {
+  background-color: var(--gs-primary-soft);
+  color: var(--gs-primary-dark);
+}
+
+@media (min-width: 992px) {
+  #mainNav {
+    padding-top: 0;
+    padding-bottom: 0;
+    background-color: transparent;
+    box-shadow: none;
+  }
+
+  #mainNav .navbar-brand {
+    color: rgba(255, 255, 255, 0.88);
+    padding: 0.5rem 0;
+    transition: color 0.3s ease;
+  }
+
+  #mainNav .navbar-brand:hover,
+  #mainNav .navbar-brand:focus {
+    color: #ffffff;
+  }
+
+  #mainNav .nav-link {
+    padding: 1.75rem 1.25rem;
+    color: rgba(255, 255, 255, 0.8);
+    border-bottom: 0.22rem solid transparent;
+    transition: color 0.3s ease, border-color 0.2s ease, padding 0.25s ease;
+  }
+
+  #mainNav .nav-link:hover,
+  #mainNav .nav-link:focus {
+    color: #ffffff;
+  }
+
+  #mainNav .nav-link.active {
+    color: #ffffff;
+    border-bottom-color: var(--gs-primary);
+  }
+
+  #mainNav.navbar-shrink {
+    background-color: rgba(255, 255, 255, 0.97);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.07);
+  }
+
+  #mainNav.navbar-shrink .navbar-brand,
+  #mainNav.navbar-shrink .navbar-brand:hover,
+  #mainNav.navbar-shrink .navbar-brand:focus {
+    color: #141619;
+  }
+
+  #mainNav.navbar-shrink .nav-link {
+    color: #212529;
+    padding: 1.3rem 1.25rem 1.08rem;
+  }
+
+  #mainNav.navbar-shrink .nav-link:hover,
+  #mainNav.navbar-shrink .nav-link:focus,
+  #mainNav.navbar-shrink .nav-link.active {
+    color: var(--gs-primary-dark);
+    border-bottom-color: var(--gs-primary);
+  }
+}
+
+/* ==========================================================================
+   Masthead (Page d'accueil) & Page Hero (Pages intérieures)
+   ========================================================================== */
+.masthead {
+  position: relative;
+  width: 100%;
+  min-height: 92vh;
+  padding: 10rem 0 7rem;
+  background:
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.48) 0%, rgba(0, 0, 0, 0.72) 75%, #000000 100%),
+    url("../assets/img/bg-masthead.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.masthead h1 {
+  font-size: 2.35rem;
+  line-height: 1.15;
+  letter-spacing: 0.45rem;
+  background: linear-gradient(rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.58));
+  -webkit-text-fill-color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.masthead .eyebrow,
+.page-hero .eyebrow {
+  color: #8cc5c1;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.65);
+}
+
+.masthead .masthead-subtitle {
+  max-width: 38rem;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.84);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
+}
+
+@media (min-width: 768px) {
+  .masthead h1 {
+    font-size: 3.6rem;
+    letter-spacing: 0.6rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .masthead {
+    height: 100vh;
+    min-height: 40rem;
+    padding: 0;
+  }
+
+  .masthead h1 {
+    font-size: 4.75rem;
+    letter-spacing: 0.72rem;
+  }
+
+  .masthead .masthead-subtitle {
+    font-size: 1.2rem;
+  }
+}
+
+/* En-tête sobre des pages secondaires (CV, Portfolio, Compétences, Projets, Mentions) */
+.page-hero {
+  position: relative;
+  padding: 8.5rem 0 4.5rem;
+  background:
+    linear-gradient(to bottom, rgba(10, 12, 15, 0.74) 0%, rgba(18, 21, 25, 0.88) 78%, #141619 100%),
+    url("../assets/img/bg-masthead.jpg");
+  background-position: center 35%;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+}
+
+.page-hero h1 {
+  font-size: 2.1rem;
+  letter-spacing: 0.2rem;
+  text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+  .page-hero h1 {
+    font-size: 2.75rem;
+    letter-spacing: 0.28rem;
+  }
+}
+
+.page-hero .lead {
+  color: rgba(255, 255, 255, 0.76);
+  max-width: 46rem;
+}
+
+.breadcrumb-gs .breadcrumb-item,
+.breadcrumb-gs .breadcrumb-item::before {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 0.85rem;
+}
+
+.breadcrumb-gs .breadcrumb-item a {
+  color: rgba(255, 255, 255, 0.82);
+  text-decoration: none;
+}
+
+.breadcrumb-gs .breadcrumb-item a:hover {
+  color: var(--gs-primary);
+}
+
+.breadcrumb-gs .breadcrumb-item.active {
+  color: var(--gs-primary);
+}
+
+/* ==========================================================================
+   Sections de la page d'accueil (fidèles au rythme Grayscale)
+   ========================================================================== */
+.about-section {
+  padding: 6rem 0 5.5rem;
+  background: linear-gradient(to bottom, #000000 0%, rgba(16, 18, 22, 0.96) 75%, #16191d 100%);
+}
+
+.about-stat {
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background-color: rgba(255, 255, 255, 0.03);
+  border-top: 2px solid var(--gs-primary);
+  border-radius: 0.25rem;
+  padding: 1.5rem 1.25rem;
+  height: 100%;
+}
+
+.projects-section {
+  padding: 6rem 0;
+  background-color: var(--gs-light);
+}
+
+.projects-section .featured-text {
+  padding: 2rem 0 0;
+}
+
+@media (min-width: 992px) {
+  .projects-section .featured-text {
+    padding: 0 0 0 2.5rem;
+    border-left: 0.45rem solid var(--gs-primary);
+  }
+}
+
+.projects-section .project-tile {
+  background-color: #111315;
+  min-height: 100%;
+}
+
+.projects-section .project-text {
+  padding: 2.75rem 2.25rem;
+}
+
+@media (min-width: 992px) {
+  .projects-section .project-text {
+    padding: 4rem 3.5rem;
+  }
+}
+
+.project-visual {
+  position: relative;
+  overflow: hidden;
+  min-height: 280px;
+  height: 100%;
+  background-color: #141619;
+}
+
+.project-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.04);
+  transition: transform 0.6s ease;
+}
+
+.project-visual:hover img {
+  transform: scale(1.03);
+}
+
+.project-visual-badge {
+  position: absolute;
+  bottom: 1.25rem;
+  left: 1.25rem;
+  background-color: rgba(0, 0, 0, 0.72);
+  color: #ffffff;
+  border-left: 3px solid var(--gs-primary);
+  padding: 0.4rem 0.85rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.06rem;
+}
+
+.divider-sage {
+  width: 3.5rem;
+  border-top: 0.22rem solid var(--gs-primary);
+  opacity: 1;
+}
+
+/* ==========================================================================
+   Cartes éditoriales sobres (CV, Portfolio, Compétences, Projets, Mentions)
+   ========================================================================== */
+.section-light {
+  padding: 4.5rem 0;
+  background-color: var(--gs-light);
+}
+
+.card-gs {
+  background-color: var(--gs-surface);
+  border: 1px solid var(--gs-border);
+  border-bottom: 0.25rem solid var(--gs-primary);
+  border-radius: 0.35rem;
+  box-shadow: 0 8px 24px rgba(17, 24, 39, 0.05);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.card-gs-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 34px rgba(17, 24, 39, 0.1);
+}
+
+.card-gs-flat {
+  background-color: var(--gs-surface);
+  border: 1px solid var(--gs-border);
+  border-radius: 0.35rem;
+  box-shadow: 0 4px 16px rgba(17, 24, 39, 0.04);
+  min-width: 0;
+  max-width: 100%;
+}
+
+.icon-pill {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.35rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--gs-primary-soft);
+  color: var(--gs-primary-dark);
+  font-size: 1.35rem;
+}
+
+.badge-gs {
+  background-color: var(--gs-primary-soft);
+  color: var(--gs-primary-dark);
+  border: 1px solid rgba(100, 161, 157, 0.35);
+  font-weight: 600;
+  font-size: 0.76rem;
+  padding: 0.35em 0.7em;
+  white-space: normal;
+  text-align: left;
+  line-height: 1.4;
+}
+
+.badge-dark-gs {
+  background-color: #1e2226;
+  color: #f8f9fa;
+  font-weight: 500;
+  font-size: 0.76rem;
+  padding: 0.35em 0.7em;
+  white-space: normal;
+  text-align: left;
+  line-height: 1.4;
+}
+
+/* Timeline CV sobre */
+.timeline-gs {
+  position: relative;
+  padding-left: 1.75rem;
+  border-left: 2px solid rgba(100, 161, 157, 0.45);
+}
+
+.timeline-gs-item {
+  position: relative;
+  padding-bottom: 1.85rem;
+}
+
+.timeline-gs-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-gs-dot {
+  position: absolute;
+  left: -2.2rem;
+  top: 0.3rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--gs-primary);
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 2px var(--gs-primary);
+}
+
+/* Barres de progression CV */
+.progress-gs {
+  height: 0.45rem;
+  background-color: #e9ecef;
+  border-radius: 999px;
+}
+
+.progress-gs .progress-bar {
+  background-color: var(--gs-primary);
+  border-radius: 999px;
+}
+
+/* Fenêtre de code / CLI sobre pour les traces SAÉ */
+.code-window {
+  background-color: #141619;
+  color: #e5e7eb;
+  border-radius: 0.35rem;
+  overflow: hidden;
+  border: 1px solid #2b3036;
+  max-width: 100%;
+  width: 100%;
+}
+
+.code-window-header {
+  background-color: #1e2226;
+  padding: 0.55rem 1rem;
+  border-bottom: 1px solid #2b3036;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  color: #adb5bd;
+}
+
+.code-window pre {
+  margin: 0;
+  padding: 1.1rem 1.25rem;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  max-width: 100%;
+  overflow-x: auto;
+  color: #f1f5f9;
+}
+
+.code-window pre code {
+  display: block;
+  min-width: 0;
+}
+
+/* Cartes d'apprentissages critiques */
+.ac-card {
+  background-color: #f8f9fa;
+  border: 1px solid var(--gs-border);
+  border-left: 3px solid var(--gs-primary);
+  border-radius: 0.25rem;
+  padding: 1rem 1.15rem;
+  height: 100%;
+}
+
+/* Encart discret pour les traces à compléter */
+.note-editorial {
+  background-color: #ffffff;
+  border: 1px solid var(--gs-border);
+  border-left: 4px solid #6c757d;
+  border-radius: 0.25rem;
+  padding: 1rem 1.25rem;
+  color: var(--gs-muted);
+}
+
+/* Tableaux sobres */
+.table-gs thead th {
+  font-family: "Varela Round", sans-serif;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08rem;
+  color: var(--gs-primary-dark);
+  border-bottom: 2px solid var(--gs-primary);
+  background-color: #f8f9fa;
+}
+
+/* ==========================================================================
+   Section Contact & Pied de page (identiques au style Grayscale)
+   ========================================================================== */
+.contact-section {
+  padding: 5rem 0 3.5rem;
+  background-color: #000000;
+}
+
+.contact-section .card {
+  border: 0;
+  border-bottom: 0.25rem solid var(--gs-primary);
+  border-radius: 0.35rem;
+}
+
+.contact-section .card h3 {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15rem;
+}
+
+.contact-section .card hr {
+  opacity: 1;
+  border-color: var(--gs-primary);
+  border-width: 0.2rem;
+  width: 3rem;
+}
+
+.contact-section .social {
+  margin-top: 3.5rem;
+}
+
+.contact-section .social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 3rem;
+  width: 3rem;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 100%;
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-section .social a:hover,
+.contact-section .social a:focus {
+  background-color: var(--gs-primary);
+  border-color: var(--gs-primary);
+  color: #ffffff;
+}
+
+.footer {
+  padding: 3rem 0;
+  background-color: #000000;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.footer a {
+  color: rgba(255, 255, 255, 0.74);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer a:hover,
+.footer a:focus {
+  color: var(--gs-primary);
+}
+
+/* Mode impression propre pour le CV */
+@media print {
+  #mainNav,
+  .footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .page-hero {
+    padding: 1.5rem 0;
+    background: #ffffff !important;
+    color: #000000 !important;
+    border-bottom: 2px solid #64a19d;
+  }
+
+  .page-hero .lead {
+    color: #333333 !important;
+  }
+
+  body,
+  .section-light {
+    background-color: #ffffff !important;
+    padding-top: 1rem !important;
+  }
+
+  .card-gs,
+  .card-gs-flat {
+    box-shadow: none !important;
+    border: 1px solid #d1d5db !important;
+    break-inside: avoid;
+  }
+}

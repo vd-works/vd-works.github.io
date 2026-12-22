@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1620" height="626" viewBox="0 0 1620 626">
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+  </marker>
+</defs>
+<rect width="1620" height="626" fill="#ffffff" rx="10"/>
+<rect x="1" y="1" width="1618" height="624" fill="none" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+<rect x="0" y="0" width="1620" height="52" fill="#0f294a" rx="10"/>
+<rect x="0" y="32" width="1620" height="20" fill="#0f294a"/>
+<text x="24" y="33" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff">Planning Gantt — SAÉ 1.05 : Qualité de l'air (Indice ATMO Hauts-de-France)</text>
+<text x="1596" y="32" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#bfdbfe">SAÉ 1.05 · Planning projet en binôme</text>
+<rect x="0" y="52" width="1620" height="60" fill="#f1f5f9"/>
+<line x1="0" y1="112" x2="1620" y2="112" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="24" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">ID</text>
+<text x="64" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">TÂCHE</text>
+<text x="505" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">DURÉE</text>
+<text x="585" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">RESPONSABLE(S)</text>
+<line x1="760" y1="52" x2="760" y2="572" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="760.0" y1="82" x2="760.0" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="773.4" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">09</text>
+<line x1="786.8" y1="82" x2="786.8" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="813.7" y1="82" x2="813.7" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="827.1" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">11</text>
+<rect x="840.5" y="112" width="26.8" height="460" fill="#f8fafc"/>
+<line x1="840.5" y1="82" x2="840.5" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="867.4" y="112" width="26.8" height="460" fill="#f8fafc"/>
+<line x1="867.4" y1="82" x2="867.4" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="880.8" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">13</text>
+<line x1="894.2" y1="82" x2="894.2" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="921.0" y1="82" x2="921.0" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="934.5" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">15</text>
+<line x1="947.9" y1="82" x2="947.9" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="974.7" y1="82" x2="974.7" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="988.1" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">17</text>
+<line x1="1001.5" y1="82" x2="1001.5" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="1028.4" y="112" width="26.8" height="460" fill="#f8fafc"/>
+<line x1="1028.4" y1="82" x2="1028.4" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1041.8" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">19</text>
+<rect x="1055.2" y="112" width="26.8" height="460" fill="#f8fafc"/>
+<line x1="1055.2" y1="82" x2="1055.2" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="1082.1" y1="82" x2="1082.1" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1095.5" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">21</text>
+<line x1="1108.9" y1="82" x2="1108.9" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="1135.7" y1="82" x2="1135.7" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1149.2" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">23</text>
+<line x1="1162.6" y1="82" x2="1162.6" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="1189.4" y1="82" x2="1189.4" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1202.8" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">25</text>
+<rect x="1216.3" y="112" width="26.8" height="460" fill="#f8fafc"/>
+<line x1="1216.3" y1="82" x2="1216.3" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<rect x="1243.1" y="112" width="26.8" height="460" fill="#f8fafc"/>
+<line x1="1243.1" y1="82" x2="1243.1" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1256.5" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">27</text>
+<line x1="1269.9" y1="82" x2="1269.9" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="1296.8" y1="82" x2="1296.8" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1310.2" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">29</text>
+<line x1="1323.6" y1="82" x2="1323.6" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="1350.5" y1="82" x2="1350.5" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1363.9" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">31</text>
+<line x1="1377.3" y1="82" x2="1377.3" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1068.6" y="73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f294a">Décembre 2026</text>
+<line x1="1377.3" y1="52" x2="1377.3" y2="572" stroke="#94a3b8" stroke-width="1.2"/>
+<rect x="1404.1" y="112" width="26.8" height="460" fill="#f8fafc"/>
+<line x1="1404.1" y1="82" x2="1404.1" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1417.5" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">02</text>
+<rect x="1431.0" y="112" width="26.8" height="460" fill="#f8fafc"/>
+<line x1="1431.0" y1="82" x2="1431.0" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="1457.8" y1="82" x2="1457.8" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1471.2" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">04</text>
+<line x1="1484.6" y1="82" x2="1484.6" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="1511.5" y1="82" x2="1511.5" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1524.9" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">06</text>
+<line x1="1538.3" y1="82" x2="1538.3" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="1565.2" y1="82" x2="1565.2" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1578.6" y="102" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#475569">08</text>
+<text x="1484.6" y="73" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f294a">Janvier 2027</text>
+<line x1="760" y1="82" x2="1592" y2="82" stroke="#cbd5e1" stroke-width="1"/>
+<rect x="2" y="112" width="757" height="46" fill="#f8fafc"/>
+<line x1="0" y1="158" x2="1620" y2="158" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="140.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">1</text>
+<text x="64" y="140.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Projet SAE 1.05 — Indice ATMO Hauts-de-France</text>
+<text x="523" y="140.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">19 j</text>
+<rect x="786.8" y="126.0" width="724.6" height="18" rx="4" fill="#64748b"/>
+<rect x="786.8" y="126.0" width="202.9" height="18" rx="4" fill="#1e293b"/>
+<text x="1519.5" y="139.0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#334155">28 %</text>
+<rect x="2" y="158" width="757" height="46" fill="#ffffff"/>
+<line x1="0" y1="204" x2="1620" y2="204" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="186.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">2</text>
+<text x="78" y="186.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Cadrage, sujet ATMO et fichier intentions.md</text>
+<text x="523" y="186.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">2 j</text>
+<rect x="585" y="170.0" width="72" height="22" rx="11" fill="#dbeafe"/>
+<text x="621.0" y="185.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e40af">Moi</text>
+<rect x="663" y="170.0" width="76" height="22" rx="11" fill="#fce7f3"/>
+<text x="701.0" y="185.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9d174d">Binôme</text>
+<rect x="786.8" y="169.0" width="53.7" height="24" rx="6" fill="#0f766e" opacity="0.88"/>
+<rect x="786.8" y="169.0" width="53.7" height="24" rx="6" fill="#0f766e"/>
+<text x="848.5" y="185.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">10/12–11/12 ✓</text>
+<rect x="2" y="204" width="757" height="46" fill="#fcfdff"/>
+<line x1="0" y1="250" x2="1620" y2="250" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="232.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">3</text>
+<text x="78" y="232.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Creation depot GitLab et premiers commits</text>
+<text x="523" y="232.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">2 j</text>
+<rect x="585" y="216.0" width="72" height="22" rx="11" fill="#dbeafe"/>
+<text x="621.0" y="231.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e40af">Moi</text>
+<rect x="786.8" y="215.0" width="53.7" height="24" rx="6" fill="#0f766e" opacity="0.88"/>
+<rect x="786.8" y="215.0" width="53.7" height="24" rx="6" fill="#0f766e"/>
+<text x="848.5" y="231.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">10/12–11/12 ✓</text>
+<rect x="2" y="250" width="757" height="46" fill="#ffffff"/>
+<line x1="0" y1="296" x2="1620" y2="296" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="278.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">4</text>
+<text x="78" y="278.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Planification : Gantt, carte mentale, choix graphique</text>
+<text x="523" y="278.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">2 j</text>
+<rect x="585" y="262.0" width="72" height="22" rx="11" fill="#dbeafe"/>
+<text x="621.0" y="277.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e40af">Moi</text>
+<rect x="663" y="262.0" width="76" height="22" rx="11" fill="#fce7f3"/>
+<text x="701.0" y="277.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9d174d">Binôme</text>
+<rect x="894.2" y="261.0" width="53.7" height="24" rx="6" fill="#d97706" opacity="0.88"/>
+<rect x="894.2" y="261.0" width="53.7" height="24" rx="6" fill="#d97706"/>
+<text x="955.9" y="277.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">14/12–15/12 ✓</text>
+<rect x="2" y="296" width="757" height="46" fill="#fcfdff"/>
+<line x1="0" y1="342" x2="1620" y2="342" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="324.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">5</text>
+<text x="78" y="324.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Script 1 : Collecte automatisee ATMO HdF -&gt; CSV</text>
+<text x="523" y="324.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">3 j</text>
+<rect x="585" y="308.0" width="72" height="22" rx="11" fill="#dbeafe"/>
+<text x="621.0" y="323.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e40af">Moi</text>
+<rect x="947.9" y="307.0" width="80.5" height="24" rx="6" fill="#16a34a" opacity="0.88"/>
+<text x="1036.4" y="323.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">16/12–18/12</text>
+<rect x="2" y="342" width="757" height="46" fill="#ffffff"/>
+<line x1="0" y1="388" x2="1620" y2="388" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="370.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">6</text>
+<text x="78" y="370.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Script 2 : Nettoyage CSV et export userdata.json</text>
+<text x="523" y="370.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">3 j</text>
+<rect x="585" y="354.0" width="76" height="22" rx="11" fill="#fce7f3"/>
+<text x="623.0" y="369.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9d174d">Binôme</text>
+<rect x="1082.1" y="353.0" width="80.5" height="24" rx="6" fill="#2563eb" opacity="0.88"/>
+<text x="1170.6" y="369.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">21/12–23/12</text>
+<rect x="2" y="388" width="757" height="46" fill="#fcfdff"/>
+<line x1="0" y1="434" x2="1620" y2="434" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="416.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">7</text>
+<text x="78" y="416.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Visualisation Web : index.php (CanvasJS) et CSS</text>
+<text x="523" y="416.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">4 j</text>
+<rect x="585" y="400.0" width="76" height="22" rx="11" fill="#fce7f3"/>
+<text x="623.0" y="415.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9d174d">Binôme</text>
+<rect x="1162.6" y="399.0" width="161.0" height="24" rx="6" fill="#c026d3" opacity="0.88"/>
+<text x="1331.6" y="415.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">24/12–29/12</text>
+<rect x="2" y="434" width="757" height="46" fill="#ffffff"/>
+<line x1="0" y1="480" x2="1620" y2="480" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="462.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">8</text>
+<text x="78" y="462.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Deploiement Apache IUT (~/public_html) et tests</text>
+<text x="523" y="462.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">2 j</text>
+<rect x="585" y="446.0" width="72" height="22" rx="11" fill="#dbeafe"/>
+<text x="621.0" y="461.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e40af">Moi</text>
+<rect x="1323.6" y="445.0" width="53.7" height="24" rx="6" fill="#0284c7" opacity="0.88"/>
+<text x="1385.3" y="461.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">30/12–31/12</text>
+<rect x="2" y="480" width="757" height="46" fill="#fcfdff"/>
+<line x1="0" y1="526" x2="1620" y2="526" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="508.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">9</text>
+<text x="78" y="508.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500" fill="#0f172a">Finalisation README, portfolios et support oral</text>
+<text x="523" y="508.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">3 j</text>
+<rect x="585" y="492.0" width="72" height="22" rx="11" fill="#dbeafe"/>
+<text x="621.0" y="507.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e40af">Moi</text>
+<rect x="663" y="492.0" width="76" height="22" rx="11" fill="#fce7f3"/>
+<text x="701.0" y="507.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9d174d">Binôme</text>
+<rect x="1377.3" y="491.0" width="134.2" height="24" rx="6" fill="#7c3aed" opacity="0.88"/>
+<text x="1519.5" y="507.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">01/01–05/01</text>
+<rect x="2" y="526" width="757" height="46" fill="#ffffff"/>
+<line x1="0" y1="572" x2="1620" y2="572" stroke="#e2e8f0" stroke-width="1"/>
+<text x="30" y="554.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">10</text>
+<text x="64" y="554.0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0f172a">Soutenance orale et evaluation GitLab (10 min)</text>
+<text x="523" y="554.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#334155">1 j</text>
+<rect x="585" y="538.0" width="72" height="22" rx="11" fill="#dbeafe"/>
+<text x="621.0" y="553.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1e40af">Moi</text>
+<rect x="663" y="538.0" width="76" height="22" rx="11" fill="#fce7f3"/>
+<text x="701.0" y="553.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#9d174d">Binôme</text>
+<rect x="1511.5" y="537.0" width="26.8" height="24" rx="6" fill="#dc2626" opacity="0.88"/>
+<text x="1546.3" y="553.0" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">06/01</text>
+<path d="M 840.5 181.0 L 850.5 181.0 L 850.5 227.0 L 882.2 227.0 L 882.2 273.0 L 892.2 273.0" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 947.9 273.0 L 957.9 273.0 L 957.9 296.0 L 935.9 296.0 L 935.9 319.0 L 945.9 319.0" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1028.4 319.0 L 1038.4 319.0 L 1038.4 342.0 L 1070.1 342.0 L 1070.1 365.0 L 1080.1 365.0" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1162.6 365.0 L 1172.6 365.0 L 1172.6 388.0 L 1150.6 388.0 L 1150.6 411.0 L 1160.6 411.0" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1323.6 411.0 L 1333.6 411.0 L 1333.6 434.0 L 1311.6 434.0 L 1311.6 457.0 L 1321.6 457.0" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1377.3 457.0 L 1387.3 457.0 L 1387.3 480.0 L 1365.3 480.0 L 1365.3 503.0 L 1375.3 503.0" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+<path d="M 1511.5 503.0 L 1521.5 503.0 L 1521.5 526.0 L 1499.5 526.0 L 1499.5 549.0 L 1509.5 549.0" fill="none" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="1" y="572" width="1618" height="53" fill="#f8fafc"/>
+<line x1="0" y1="572" x2="1620" y2="572" stroke="#cbd5e1" stroke-width="1"/>
+<text x="24" y="604" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#475569">Légende :  ✓ Tâche terminée   ·   Flèches = dépendances Fin→Début (FS)   ·   Zones grisées = week-ends   ·   Fichier modifiable dans onlinegantt.com : docs/gantt_sae105_atmo_hdf.gantt</text>
+</svg>

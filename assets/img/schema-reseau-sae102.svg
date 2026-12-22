@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" role="img" aria-label="Schéma de topologie réseau local VLAN et routage inter-VLAN pour la SAÉ 1.02">
+  <rect width="860" height="360" rx="8" fill="#141619"/>
+  <rect x="14" y="14" width="832" height="332" rx="6" fill="none" stroke="#2c3138" stroke-width="1.5"/>
+  <text x="34" y="44" fill="#64a19d" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="1">SAÉ 1.02 — TOPOLOGIE LOGIQUE D'UN RÉSEAU LOCAL SEGMENTÉ</text>
+
+  <!-- Liaisons -->
+  <g stroke="#64a19d" stroke-width="2">
+    <line x1="430" y1="120" x2="430" y2="178"/>
+    <line x1="430" y1="226" x2="180" y2="274"/>
+    <line x1="430" y1="226" x2="430" y2="274"/>
+    <line x1="430" y1="226" x2="680" y2="274"/>
+  </g>
+
+  <!-- Routeur -->
+  <rect x="340" y="68" width="180" height="52" rx="6" fill="#1e2226" stroke="#64a19d" stroke-width="2"/>
+  <text x="430" y="91" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Routeur R1</text>
+  <text x="430" y="109" text-anchor="middle" fill="#adb5bd" font-family="Consolas, monospace" font-size="11">Passerelle 192.168.10.1/24</text>
+
+  <!-- Étiquette Trunk -->
+  <rect x="444" y="137" width="108" height="24" rx="4" fill="#1e2226" stroke="#495057"/>
+  <text x="498" y="153" text-anchor="middle" fill="#64a19d" font-family="Consolas, monospace" font-size="11">Trunk 802.1Q</text>
+
+  <!-- Switch -->
+  <rect x="330" y="178" width="200" height="48" rx="6" fill="#1e2226" stroke="#adb5bd" stroke-width="1.8"/>
+  <text x="430" y="199" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700">Commutateur SW1</text>
+  <text x="430" y="216" text-anchor="middle" fill="#ced4da" font-family="Consolas, monospace" font-size="11">VLAN 10 (Admin) · VLAN 20 (Postes)</text>
+
+  <!-- Postes -->
+  <rect x="85" y="274" width="190" height="54" rx="6" fill="#1a1d21" stroke="#64a19d" stroke-width="1.5"/>
+  <text x="180" y="297" text-anchor="middle" fill="#f8f9fa" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Poste PC-1 (VLAN 10)</text>
+  <text x="180" y="315" text-anchor="middle" fill="#adb5bd" font-family="Consolas, monospace" font-size="11">192.168.10.10 / 24</text>
+
+  <rect x="335" y="274" width="190" height="54" rx="6" fill="#1a1d21" stroke="#6c757d" stroke-width="1.5"/>
+  <text x="430" y="297" text-anchor="middle" fill="#f8f9fa" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Poste PC-2 (VLAN 20)</text>
+  <text x="430" y="315" text-anchor="middle" fill="#adb5bd" font-family="Consolas, monospace" font-size="11">192.168.20.10 / 24</text>
+
+  <rect x="585" y="274" width="190" height="54" rx="6" fill="#1a1d21" stroke="#64a19d" stroke-width="1.5"/>
+  <text x="680" y="297" text-anchor="middle" fill="#f8f9fa" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600">Serveur DHCP / DNS</text>
+  <text x="680" y="315" text-anchor="middle" fill="#adb5bd" font-family="Consolas, monospace" font-size="11">192.168.10.254 / 24</text>
+</svg>

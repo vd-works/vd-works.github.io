@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="1020" viewBox="0 0 1900 1020">
+<defs>
+  <linearGradient id="rootGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0f294a"/>
+    <stop offset="100%" stop-color="#1a56db"/>
+  </linearGradient>
+  <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+    <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.12"/>
+  </filter>
+</defs>
+<rect width="1900" height="1020" fill="#f8fafc"/>
+<text x="950" y="38" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#475569">CARTE MENTALE DU PROJET · SAÉ 1.05 — BUT R&amp;T</text>
+<path d="M 815.0 510.0 C 770.0 510.0, 775.0 205.0, 730.0 205.0" fill="none" stroke="#0f766e" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M 490.0 205.0 C 472.0 205.0, 473.0 113.0, 455.0 113.0" fill="none" stroke="#0f766e" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="97.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="118.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Organisation : travail en binôme</text>
+<path d="M 490.0 205.0 C 472.0 205.0, 473.0 159.0, 455.0 159.0" fill="none" stroke="#0f766e" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="143.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="164.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Sujet : Indice ATMO (data.gouv.fr, ODbL)</text>
+<path d="M 490.0 205.0 C 472.0 205.0, 473.0 205.0, 455.0 205.0" fill="none" stroke="#0f766e" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="189.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="210.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Périmètre : Hauts-de-France (02, 59, 60, 62, 80)</text>
+<path d="M 490.0 205.0 C 472.0 205.0, 473.0 251.0, 455.0 251.0" fill="none" stroke="#0f766e" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="235.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="256.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Question : Communes avec le + de jours dégradés</text>
+<path d="M 490.0 205.0 C 472.0 205.0, 473.0 297.0, 455.0 297.0" fill="none" stroke="#0f766e" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="281.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="302.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Livrable Moodle : docs/intentions.md</text>
+<rect x="490" y="180.0" width="240" height="50" rx="12" fill="#e6f4f1" stroke="#0f766e" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="610.0" y="210.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0f766e">1. Cadrage &amp; Équipe</text>
+<path d="M 815.0 510.0 C 770.0 510.0, 775.0 515.0, 730.0 515.0" fill="none" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M 490.0 515.0 C 472.0 515.0, 473.0 423.0, 455.0 423.0" fill="none" stroke="#b45309" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="407.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="428.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Dépôt GitLab du projet (ATMO HdF)</text>
+<path d="M 490.0 515.0 C 472.0 515.0, 473.0 469.0, 455.0 469.0" fill="none" stroke="#b45309" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="453.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="474.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Partage accès : binôme + enseignants</text>
+<path d="M 490.0 515.0 C 472.0 515.0, 473.0 515.0, 455.0 515.0" fill="none" stroke="#b45309" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="499.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="520.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Carte mentale des tâches (XMind)</text>
+<path d="M 490.0 515.0 C 472.0 515.0, 473.0 561.0, 455.0 561.0" fill="none" stroke="#b45309" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="545.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="566.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Planning Gantt &amp; dépendances (Online Gantt)</text>
+<path d="M 490.0 515.0 C 472.0 515.0, 473.0 607.0, 455.0 607.0" fill="none" stroke="#b45309" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="591.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="612.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Choix graphique : Barres horizontales (Chart Chooser)</text>
+<rect x="490" y="490.0" width="240" height="50" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="610.0" y="520.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#b45309">2. Planification &amp; Outils</text>
+<path d="M 815.0 510.0 C 770.0 510.0, 775.0 825.0, 730.0 825.0" fill="none" stroke="#1d4ed8" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M 490.0 825.0 C 472.0 825.0, 473.0 733.0, 455.0 733.0" fill="none" stroke="#1d4ed8" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="717.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="738.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Constat : CSV data.gouv.fr limité à 2 jours (J, J+1)</text>
+<path d="M 490.0 825.0 C 472.0 825.0, 473.0 779.0, 455.0 779.0" fill="none" stroke="#1d4ed8" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="763.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="784.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Flux officiel annuel : Atmo Hauts-de-France (2026)</text>
+<path d="M 490.0 825.0 C 472.0 825.0, 473.0 825.0, 455.0 825.0" fill="none" stroke="#1d4ed8" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="809.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="830.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Script : scripts/1_telecharger_donnees.py</text>
+<path d="M 490.0 825.0 C 472.0 825.0, 473.0 871.0, 455.0 871.0" fill="none" stroke="#1d4ed8" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="855.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="876.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Boucle sur 5 départements (&lt; 1 000 communes/req.)</text>
+<path d="M 490.0 825.0 C 472.0 825.0, 473.0 917.0, 455.0 917.0" fill="none" stroke="#1d4ed8" stroke-width="2" opacity="0.75"/>
+<rect x="24" y="901.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.3" opacity="0.96"/>
+<text x="441.0" y="922.0" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Sortie : data/atmo_hdf.csv (3 789 communes)</text>
+<rect x="490" y="800.0" width="240" height="50" rx="12" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="610.0" y="830.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1d4ed8">3. Collecte automatisée</text>
+<path d="M 1085.0 510.0 C 1130.0 510.0, 1125.0 205.0, 1170.0 205.0" fill="none" stroke="#6d28d9" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M 1410.0 205.0 C 1428.0 205.0, 1427.0 113.0, 1445.0 113.0" fill="none" stroke="#6d28d9" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="97.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="118.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Script : scripts/2_traiter_donnees.py</text>
+<path d="M 1410.0 205.0 C 1428.0 205.0, 1427.0 159.0, 1445.0 159.0" fill="none" stroke="#6d28d9" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="143.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="164.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Nettoyage : exclusion codes vides / code_qual = 0</text>
+<path d="M 1410.0 205.0 C 1428.0 205.0, 1427.0 205.0, 1445.0 205.0" fill="none" stroke="#6d28d9" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="189.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="210.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Seuil dégradé : code_qual &gt;= 3 (Dégradé à Extrême)</text>
+<path d="M 1410.0 205.0 C 1428.0 205.0, 1427.0 251.0, 1445.0 251.0" fill="none" stroke="#6d28d9" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="235.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="256.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Tri décroissant : Top 15 des communes</text>
+<path d="M 1410.0 205.0 C 1428.0 205.0, 1427.0 297.0, 1445.0 297.0" fill="none" stroke="#6d28d9" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="281.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="302.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Export : web/userdata.json (format wiki x, y, label)</text>
+<rect x="1170" y="180.0" width="240" height="50" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="1290.0" y="210.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#6d28d9">4. Traitement &amp; JSON</text>
+<path d="M 1085.0 510.0 C 1130.0 510.0, 1125.0 515.0, 1170.0 515.0" fill="none" stroke="#be123c" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M 1410.0 515.0 C 1428.0 515.0, 1427.0 423.0, 1445.0 423.0" fill="none" stroke="#be123c" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="407.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="428.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Page web/index.php (modèle CanvasJS du wiki)</text>
+<path d="M 1410.0 515.0 C 1428.0 515.0, 1427.0 469.0, 1445.0 469.0" fill="none" stroke="#be123c" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="453.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="474.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Lecture AJAX : jQuery $.getJSON(&#x27;./userdata.json&#x27;)</text>
+<path d="M 1410.0 515.0 C 1428.0 515.0, 1427.0 515.0, 1445.0 515.0" fill="none" stroke="#be123c" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="499.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="520.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Mise en forme lisible : web/style.css</text>
+<path d="M 1410.0 515.0 C 1428.0 515.0, 1427.0 561.0, 1445.0 561.0" fill="none" stroke="#be123c" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="545.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="566.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Déploiement serveur web Apache (~/public_html)</text>
+<path d="M 1410.0 515.0 C 1428.0 515.0, 1427.0 607.0, 1445.0 607.0" fill="none" stroke="#be123c" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="591.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#be123c" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="612.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Droits Unix www-data : chmod o+x ~ &amp; o+rX</text>
+<rect x="1170" y="490.0" width="240" height="50" rx="12" fill="#ffe4e6" stroke="#be123c" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="1290.0" y="520.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#be123c">5. Visualisation Web &amp; IUT</text>
+<path d="M 1085.0 510.0 C 1130.0 510.0, 1125.0 825.0, 1170.0 825.0" fill="none" stroke="#047857" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M 1410.0 825.0 C 1428.0 825.0, 1427.0 733.0, 1445.0 733.0" fill="none" stroke="#047857" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="717.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#047857" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="738.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">README.md relançable + liens vers chaque dossier</text>
+<path d="M 1410.0 825.0 C 1428.0 825.0, 1427.0 779.0, 1445.0 779.0" fill="none" stroke="#047857" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="763.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#047857" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="784.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Commits réguliers des 2 membres sur GitLab</text>
+<path d="M 1410.0 825.0 C 1428.0 825.0, 1427.0 825.0, 1445.0 825.0" fill="none" stroke="#047857" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="809.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#047857" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="830.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Portfolios individuels nominatifs (portfolios/)</text>
+<path d="M 1410.0 825.0 C 1428.0 825.0, 1427.0 871.0, 1445.0 871.0" fill="none" stroke="#047857" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="855.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#047857" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="876.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Support oral dans presentation/ (50 % sujet / 50 % tech)</text>
+<path d="M 1410.0 825.0 C 1428.0 825.0, 1427.0 917.0, 1445.0 917.0" fill="none" stroke="#047857" stroke-width="2" opacity="0.75"/>
+<rect x="1445.0" y="901.0" width="431.0" height="32" rx="8" fill="#ffffff" stroke="#047857" stroke-width="1.3" opacity="0.96"/>
+<text x="1459.0" y="922.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#1e293b">Démonstration live : scripts + JSON + site Web</text>
+<rect x="1170" y="800.0" width="240" height="50" rx="12" fill="#d1fae5" stroke="#047857" stroke-width="2.4" filter="url(#shadow)"/>
+<text x="1290.0" y="830.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#047857">6. Livrables &amp; Soutenance (10 min)</text>
+<rect x="815.0" y="456.0" width="270" height="108" rx="20" fill="url(#rootGrad)" filter="url(#shadow)"/>
+<text x="950.0" y="500.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">SAÉ 1.05 — Indice ATMO</text>
+<text x="950.0" y="526.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#dbeafe">Qualité de l'air · Hauts-de-France</text>
+<text x="950.0" y="546.0" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#bfdbfe">CSV → Python → JSON → Web</text>
+</svg>
